@@ -19,8 +19,21 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/khannaaarav23/Aarav_013/tree/main/0029-divide-two-integers/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/khannaaarav23/Aarav_013/tree/main/0029-divide-two-integers/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 <!---LeetCode Topics End-->
