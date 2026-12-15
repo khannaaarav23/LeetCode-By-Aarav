@@ -27,6 +27,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/khannaaarav23/Aarav_013/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -40,4 +41,16 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/khannaaarav23/Aarav_013/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/khannaaarav23/Aarav_013/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/khannaaarav23/Aarav_013/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 <!---LeetCode Topics End-->
