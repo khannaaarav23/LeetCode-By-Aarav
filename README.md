@@ -55,10 +55,12 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0100-same-tree/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/khannaaarav23/Aarav_013/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0100-same-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0100-same-tree/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/khannaaarav23/Aarav_013/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -104,4 +106,12 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0100-same-tree/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0100-same-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0100-same-tree/) | Easy |
 <!---LeetCode Topics End-->
