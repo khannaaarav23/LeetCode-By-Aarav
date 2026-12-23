@@ -50,6 +50,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [1844-replace-all-digits-with-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/khannaaarav23/Aarav_013/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -71,6 +72,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/khannaaarav23/Aarav_013/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/khannaaarav23/Aarav_013/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Prefix Sum
@@ -96,6 +98,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
