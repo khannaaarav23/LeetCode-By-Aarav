@@ -19,6 +19,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/khannaaarav23/Aarav_013/tree/main/0029-divide-two-integers/) | Medium |
+| [0319-bulb-switcher](https://github.com/khannaaarav23/Aarav_013/tree/main/0319-bulb-switcher/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -114,4 +115,8 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0100-same-tree/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/khannaaarav23/Aarav_013/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
