@@ -22,6 +22,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [0319-bulb-switcher](https://github.com/khannaaarav23/Aarav_013/tree/main/0319-bulb-switcher/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3894-traffic-signal-color](https://github.com/khannaaarav23/Aarav_013/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,6 +60,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/khannaaarav23/Aarav_013/tree/main/3894-traffic-signal-color/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -135,4 +137,5 @@ New solutions are added as new problem folders, so this overview does not need a
 | ------- | ------- |
 | [0289-game-of-life](https://github.com/khannaaarav23/Aarav_013/tree/main/0289-game-of-life/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/khannaaarav23/Aarav_013/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/khannaaarav23/Aarav_013/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
