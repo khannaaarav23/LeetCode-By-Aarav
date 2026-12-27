@@ -45,6 +45,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Sorting
@@ -56,6 +57,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [1844-replace-all-digits-with-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/khannaaarav23/Aarav_013/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -87,6 +89,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/khannaaarav23/Aarav_013/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
@@ -103,6 +106,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0027-remove-element](https://github.com/khannaaarav23/Aarav_013/tree/main/0027-remove-element/) | Easy |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/khannaaarav23/Aarav_013/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -145,4 +149,12 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0427-construct-quad-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0427-construct-quad-tree/) | Medium |
+## Rolling Hash
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 <!---LeetCode Topics End-->
