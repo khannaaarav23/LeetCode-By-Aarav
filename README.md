@@ -19,6 +19,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/khannaaarav23/Aarav_013/tree/main/0029-divide-two-integers/) | Medium |
+| [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0319-bulb-switcher](https://github.com/khannaaarav23/Aarav_013/tree/main/0319-bulb-switcher/) | Medium |
 | [0537-complex-number-multiplication](https://github.com/khannaaarav23/Aarav_013/tree/main/0537-complex-number-multiplication/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0672-bulb-switcher-ii/) | Medium |
@@ -94,6 +95,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
@@ -136,11 +138,13 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0100-same-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0100-same-tree/) | Easy |
 | [0427-construct-quad-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0427-construct-quad-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0100-same-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0100-same-tree/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
@@ -165,4 +169,8 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
 <!---LeetCode Topics End-->
