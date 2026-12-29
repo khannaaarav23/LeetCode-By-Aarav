@@ -32,6 +32,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/khannaaarav23/Aarav_013/tree/main/0018-4sum/) | Medium |
 | [0027-remove-element](https://github.com/khannaaarav23/Aarav_013/tree/main/0027-remove-element/) | Easy |
 | [0289-game-of-life](https://github.com/khannaaarav23/Aarav_013/tree/main/0289-game-of-life/) | Medium |
 | [0427-construct-quad-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0427-construct-quad-tree/) | Medium |
@@ -53,6 +54,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/khannaaarav23/Aarav_013/tree/main/0018-4sum/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/khannaaarav23/Aarav_013/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -109,6 +111,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0018-4sum](https://github.com/khannaaarav23/Aarav_013/tree/main/0018-4sum/) | Medium |
 | [0027-remove-element](https://github.com/khannaaarav23/Aarav_013/tree/main/0027-remove-element/) | Easy |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/khannaaarav23/Aarav_013/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
