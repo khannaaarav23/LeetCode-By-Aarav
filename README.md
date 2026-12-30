@@ -25,6 +25,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [0537-complex-number-multiplication](https://github.com/khannaaarav23/Aarav_013/tree/main/0537-complex-number-multiplication/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1610-maximum-number-of-visible-points](https://github.com/khannaaarav23/Aarav_013/tree/main/1610-maximum-number-of-visible-points/) | Hard |
+| [1641-count-sorted-vowel-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/1641-count-sorted-vowel-strings/) | Medium |
 | [2266-count-number-of-texts](https://github.com/khannaaarav23/Aarav_013/tree/main/2266-count-number-of-texts/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3894-traffic-signal-color](https://github.com/khannaaarav23/Aarav_013/tree/main/3894-traffic-signal-color/) | Easy |
@@ -112,6 +113,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | ------- | ------- |
 | [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
+| [1641-count-sorted-vowel-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/1641-count-sorted-vowel-strings/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2266-count-number-of-texts](https://github.com/khannaaarav23/Aarav_013/tree/main/2266-count-number-of-texts/) | Medium |
@@ -231,4 +233,8 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1610-maximum-number-of-visible-points](https://github.com/khannaaarav23/Aarav_013/tree/main/1610-maximum-number-of-visible-points/) | Hard |
+## Combinatorics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1641-count-sorted-vowel-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/1641-count-sorted-vowel-strings/) | Medium |
 <!---LeetCode Topics End-->
