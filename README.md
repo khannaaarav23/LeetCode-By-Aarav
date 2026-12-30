@@ -44,6 +44,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0427-construct-quad-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0427-construct-quad-tree/) | Medium |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/khannaaarav23/Aarav_013/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
+| [1124-longest-well-performing-interval](https://github.com/khannaaarav23/Aarav_013/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1610-maximum-number-of-visible-points](https://github.com/khannaaarav23/Aarav_013/tree/main/1610-maximum-number-of-visible-points/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/khannaaarav23/Aarav_013/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/khannaaarav23/Aarav_013/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -123,6 +124,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/khannaaarav23/Aarav_013/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
+| [1124-longest-well-performing-interval](https://github.com/khannaaarav23/Aarav_013/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/khannaaarav23/Aarav_013/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/khannaaarav23/Aarav_013/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Li Chao Tree
@@ -139,16 +141,19 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1124-longest-well-performing-interval](https://github.com/khannaaarav23/Aarav_013/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/khannaaarav23/Aarav_013/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1124-longest-well-performing-interval](https://github.com/khannaaarav23/Aarav_013/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2104-sum-of-subarray-ranges](https://github.com/khannaaarav23/Aarav_013/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/khannaaarav23/Aarav_013/tree/main/0049-group-anagrams/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1124-longest-well-performing-interval](https://github.com/khannaaarav23/Aarav_013/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/khannaaarav23/Aarav_013/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2266-count-number-of-texts](https://github.com/khannaaarav23/Aarav_013/tree/main/2266-count-number-of-texts/) | Medium |
