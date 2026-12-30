@@ -46,6 +46,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [2053-kth-distinct-string-in-an-array](https://github.com/khannaaarav23/Aarav_013/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/khannaaarav23/Aarav_013/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/khannaaarav23/Aarav_013/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3701-compute-alternating-sum](https://github.com/khannaaarav23/Aarav_013/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/khannaaarav23/Aarav_013/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/khannaaarav23/Aarav_013/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -170,6 +171,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | ------- | ------- |
 | [0289-game-of-life](https://github.com/khannaaarav23/Aarav_013/tree/main/0289-game-of-life/) | Medium |
 | [0537-complex-number-multiplication](https://github.com/khannaaarav23/Aarav_013/tree/main/0537-complex-number-multiplication/) | Medium |
+| [3701-compute-alternating-sum](https://github.com/khannaaarav23/Aarav_013/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/khannaaarav23/Aarav_013/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/khannaaarav23/Aarav_013/tree/main/3894-traffic-signal-color/) | Easy |
 ## Divide and Conquer
