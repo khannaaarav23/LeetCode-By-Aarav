@@ -35,6 +35,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | ------- | ------- |
 | [0018-4sum](https://github.com/khannaaarav23/Aarav_013/tree/main/0018-4sum/) | Medium |
 | [0027-remove-element](https://github.com/khannaaarav23/Aarav_013/tree/main/0027-remove-element/) | Easy |
+| [0049-group-anagrams](https://github.com/khannaaarav23/Aarav_013/tree/main/0049-group-anagrams/) | Medium |
 | [0289-game-of-life](https://github.com/khannaaarav23/Aarav_013/tree/main/0289-game-of-life/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0427-construct-quad-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0427-construct-quad-tree/) | Medium |
@@ -58,6 +59,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0018-4sum](https://github.com/khannaaarav23/Aarav_013/tree/main/0018-4sum/) | Medium |
+| [0049-group-anagrams](https://github.com/khannaaarav23/Aarav_013/tree/main/0049-group-anagrams/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -65,6 +67,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/khannaaarav23/Aarav_013/tree/main/0049-group-anagrams/) | Medium |
 | [0537-complex-number-multiplication](https://github.com/khannaaarav23/Aarav_013/tree/main/0537-complex-number-multiplication/) | Medium |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [1844-replace-all-digits-with-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -132,6 +135,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/khannaaarav23/Aarav_013/tree/main/0049-group-anagrams/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/khannaaarav23/Aarav_013/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
