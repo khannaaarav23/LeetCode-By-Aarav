@@ -24,6 +24,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/khannaaarav23/Aarav_013/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
 | [0537-complex-number-multiplication](https://github.com/khannaaarav23/Aarav_013/tree/main/0537-complex-number-multiplication/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [2266-count-number-of-texts](https://github.com/khannaaarav23/Aarav_013/tree/main/2266-count-number-of-texts/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3894-traffic-signal-color](https://github.com/khannaaarav23/Aarav_013/tree/main/3894-traffic-signal-color/) | Easy |
 ## Bit Manipulation
@@ -78,6 +79,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [2053-kth-distinct-string-in-an-array](https://github.com/khannaaarav23/Aarav_013/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
+| [2266-count-number-of-texts](https://github.com/khannaaarav23/Aarav_013/tree/main/2266-count-number-of-texts/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3894-traffic-signal-color](https://github.com/khannaaarav23/Aarav_013/tree/main/3894-traffic-signal-color/) | Easy |
 ## Depth-First Search
@@ -109,6 +111,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
+| [2266-count-number-of-texts](https://github.com/khannaaarav23/Aarav_013/tree/main/2266-count-number-of-texts/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/khannaaarav23/Aarav_013/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/khannaaarav23/Aarav_013/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Prefix Sum
@@ -143,6 +146,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/khannaaarav23/Aarav_013/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/khannaaarav23/Aarav_013/tree/main/2262-total-appeal-of-a-string/) | Hard |
+| [2266-count-number-of-texts](https://github.com/khannaaarav23/Aarav_013/tree/main/2266-count-number-of-texts/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/khannaaarav23/Aarav_013/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Counting
