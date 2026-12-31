@@ -44,6 +44,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [0289-game-of-life](https://github.com/khannaaarav23/Aarav_013/tree/main/0289-game-of-life/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0427-construct-quad-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0427-construct-quad-tree/) | Medium |
+| [0495-teemo-attacking](https://github.com/khannaaarav23/Aarav_013/tree/main/0495-teemo-attacking/) | Easy |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/khannaaarav23/Aarav_013/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/khannaaarav23/Aarav_013/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1610-maximum-number-of-visible-points](https://github.com/khannaaarav23/Aarav_013/tree/main/1610-maximum-number-of-visible-points/) | Hard |
@@ -187,6 +188,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0289-game-of-life](https://github.com/khannaaarav23/Aarav_013/tree/main/0289-game-of-life/) | Medium |
+| [0495-teemo-attacking](https://github.com/khannaaarav23/Aarav_013/tree/main/0495-teemo-attacking/) | Easy |
 | [0537-complex-number-multiplication](https://github.com/khannaaarav23/Aarav_013/tree/main/0537-complex-number-multiplication/) | Medium |
 | [3701-compute-alternating-sum](https://github.com/khannaaarav23/Aarav_013/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/khannaaarav23/Aarav_013/tree/main/3842-toggle-light-bulbs/) | Easy |
