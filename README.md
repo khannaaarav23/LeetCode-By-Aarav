@@ -46,6 +46,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [0427-construct-quad-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0427-construct-quad-tree/) | Medium |
 | [0495-teemo-attacking](https://github.com/khannaaarav23/Aarav_013/tree/main/0495-teemo-attacking/) | Easy |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/khannaaarav23/Aarav_013/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
+| [0646-maximum-length-of-pair-chain](https://github.com/khannaaarav23/Aarav_013/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/khannaaarav23/Aarav_013/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1610-maximum-number-of-visible-points](https://github.com/khannaaarav23/Aarav_013/tree/main/1610-maximum-number-of-visible-points/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/khannaaarav23/Aarav_013/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -63,6 +64,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0045-jump-game-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0045-jump-game-ii/) | Medium |
+| [0646-maximum-length-of-pair-chain](https://github.com/khannaaarav23/Aarav_013/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -72,6 +74,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [0018-4sum](https://github.com/khannaaarav23/Aarav_013/tree/main/0018-4sum/) | Medium |
 | [0049-group-anagrams](https://github.com/khannaaarav23/Aarav_013/tree/main/0049-group-anagrams/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0646-maximum-length-of-pair-chain](https://github.com/khannaaarav23/Aarav_013/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [1610-maximum-number-of-visible-points](https://github.com/khannaaarav23/Aarav_013/tree/main/1610-maximum-number-of-visible-points/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -117,6 +120,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | ------- | ------- |
 | [0045-jump-game-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0045-jump-game-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0646-maximum-length-of-pair-chain](https://github.com/khannaaarav23/Aarav_013/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [1641-count-sorted-vowel-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/1641-count-sorted-vowel-strings/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
@@ -255,4 +259,8 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0183-customers-who-never-order](https://github.com/khannaaarav23/Aarav_013/tree/main/0183-customers-who-never-order/) | Easy |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0646-maximum-length-of-pair-chain](https://github.com/khannaaarav23/Aarav_013/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 <!---LeetCode Topics End-->
