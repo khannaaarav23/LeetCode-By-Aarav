@@ -242,4 +242,8 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1641-count-sorted-vowel-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/1641-count-sorted-vowel-strings/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/khannaaarav23/Aarav_013/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
