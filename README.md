@@ -249,4 +249,8 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/khannaaarav23/Aarav_013/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0183-customers-who-never-order](https://github.com/khannaaarav23/Aarav_013/tree/main/0183-customers-who-never-order/) | Easy |
 <!---LeetCode Topics End-->
