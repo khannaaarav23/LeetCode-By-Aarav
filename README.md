@@ -39,6 +39,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | ------- | ------- |
 | [0018-4sum](https://github.com/khannaaarav23/Aarav_013/tree/main/0018-4sum/) | Medium |
 | [0027-remove-element](https://github.com/khannaaarav23/Aarav_013/tree/main/0027-remove-element/) | Easy |
+| [0045-jump-game-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0045-jump-game-ii/) | Medium |
 | [0049-group-anagrams](https://github.com/khannaaarav23/Aarav_013/tree/main/0049-group-anagrams/) | Medium |
 | [0289-game-of-life](https://github.com/khannaaarav23/Aarav_013/tree/main/0289-game-of-life/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -60,6 +61,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0045-jump-game-ii/) | Medium |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/khannaaarav23/Aarav_013/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -112,6 +114,7 @@ New solutions are added as new problem folders, so this overview does not need a
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0045-jump-game-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0045-jump-game-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [1641-count-sorted-vowel-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/1641-count-sorted-vowel-strings/) | Medium |
