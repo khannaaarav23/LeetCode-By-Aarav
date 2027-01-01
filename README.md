@@ -47,6 +47,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [0427-construct-quad-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0427-construct-quad-tree/) | Medium |
 | [0495-teemo-attacking](https://github.com/khannaaarav23/Aarav_013/tree/main/0495-teemo-attacking/) | Easy |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/khannaaarav23/Aarav_013/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
+| [0546-remove-boxes](https://github.com/khannaaarav23/Aarav_013/tree/main/0546-remove-boxes/) | Hard |
 | [0646-maximum-length-of-pair-chain](https://github.com/khannaaarav23/Aarav_013/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/khannaaarav23/Aarav_013/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [1610-maximum-number-of-visible-points](https://github.com/khannaaarav23/Aarav_013/tree/main/1610-maximum-number-of-visible-points/) | Hard |
@@ -122,6 +123,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | ------- | ------- |
 | [0045-jump-game-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0045-jump-game-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0546-remove-boxes](https://github.com/khannaaarav23/Aarav_013/tree/main/0546-remove-boxes/) | Hard |
 | [0646-maximum-length-of-pair-chain](https://github.com/khannaaarav23/Aarav_013/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [1641-count-sorted-vowel-strings](https://github.com/khannaaarav23/Aarav_013/tree/main/1641-count-sorted-vowel-strings/) | Medium |
@@ -288,4 +290,8 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/khannaaarav23/Aarav_013/tree/main/0146-lru-cache/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0546-remove-boxes](https://github.com/khannaaarav23/Aarav_013/tree/main/0546-remove-boxes/) | Hard |
 <!---LeetCode Topics End-->
