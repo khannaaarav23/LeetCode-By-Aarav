@@ -40,6 +40,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [0018-4sum](https://github.com/khannaaarav23/Aarav_013/tree/main/0018-4sum/) | Medium |
 | [0027-remove-element](https://github.com/khannaaarav23/Aarav_013/tree/main/0027-remove-element/) | Easy |
 | [0045-jump-game-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0045-jump-game-ii/) | Medium |
+| [0046-permutations](https://github.com/khannaaarav23/Aarav_013/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/khannaaarav23/Aarav_013/tree/main/0049-group-anagrams/) | Medium |
 | [0289-game-of-life](https://github.com/khannaaarav23/Aarav_013/tree/main/0289-game-of-life/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -268,4 +269,8 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/khannaaarav23/Aarav_013/tree/main/0278-first-bad-version/) | Easy |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0046-permutations](https://github.com/khannaaarav23/Aarav_013/tree/main/0046-permutations/) | Medium |
 <!---LeetCode Topics End-->
