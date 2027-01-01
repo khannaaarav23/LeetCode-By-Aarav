@@ -161,6 +161,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/khannaaarav23/Aarav_013/tree/main/0049-group-anagrams/) | Medium |
+| [0146-lru-cache](https://github.com/khannaaarav23/Aarav_013/tree/main/0146-lru-cache/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1124-longest-well-performing-interval](https://github.com/khannaaarav23/Aarav_013/tree/main/1124-longest-well-performing-interval/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/khannaaarav23/Aarav_013/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -273,4 +274,16 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/khannaaarav23/Aarav_013/tree/main/0046-permutations/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/khannaaarav23/Aarav_013/tree/main/0146-lru-cache/) | Medium |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/khannaaarav23/Aarav_013/tree/main/0146-lru-cache/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0146-lru-cache](https://github.com/khannaaarav23/Aarav_013/tree/main/0146-lru-cache/) | Medium |
 <!---LeetCode Topics End-->
