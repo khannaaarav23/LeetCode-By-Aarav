@@ -84,6 +84,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/khannaaarav23/Aarav_013/tree/main/0049-group-anagrams/) | Medium |
+| [0344-reverse-string](https://github.com/khannaaarav23/Aarav_013/tree/main/0344-reverse-string/) | Easy |
 | [0537-complex-number-multiplication](https://github.com/khannaaarav23/Aarav_013/tree/main/0537-complex-number-multiplication/) | Medium |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [1844-replace-all-digits-with-characters](https://github.com/khannaaarav23/Aarav_013/tree/main/1844-replace-all-digits-with-characters/) | Easy |
@@ -145,6 +146,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | ------- | ------- |
 | [0018-4sum](https://github.com/khannaaarav23/Aarav_013/tree/main/0018-4sum/) | Medium |
 | [0027-remove-element](https://github.com/khannaaarav23/Aarav_013/tree/main/0027-remove-element/) | Easy |
+| [0344-reverse-string](https://github.com/khannaaarav23/Aarav_013/tree/main/0344-reverse-string/) | Easy |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/khannaaarav23/Aarav_013/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Stack
