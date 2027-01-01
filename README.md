@@ -214,6 +214,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0278-first-bad-version](https://github.com/khannaaarav23/Aarav_013/tree/main/0278-first-bad-version/) | Easy |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/khannaaarav23/Aarav_013/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -263,4 +264,8 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0646-maximum-length-of-pair-chain](https://github.com/khannaaarav23/Aarav_013/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/khannaaarav23/Aarav_013/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
