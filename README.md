@@ -19,6 +19,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/khannaaarav23/Aarav_013/tree/main/0029-divide-two-integers/) | Medium |
+| [0050-powx-n](https://github.com/khannaaarav23/Aarav_013/tree/main/0050-powx-n/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0319-bulb-switcher](https://github.com/khannaaarav23/Aarav_013/tree/main/0319-bulb-switcher/) | Medium |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/khannaaarav23/Aarav_013/tree/main/0497-random-point-in-non-overlapping-rectangles/) | Medium |
@@ -294,4 +295,8 @@ New solutions are added as new problem folders, so this overview does not need a
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0546-remove-boxes](https://github.com/khannaaarav23/Aarav_013/tree/main/0546-remove-boxes/) | Hard |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0050-powx-n](https://github.com/khannaaarav23/Aarav_013/tree/main/0050-powx-n/) | Medium |
 <!---LeetCode Topics End-->
