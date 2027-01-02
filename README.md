@@ -43,6 +43,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | [0045-jump-game-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/khannaaarav23/Aarav_013/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/khannaaarav23/Aarav_013/tree/main/0049-group-anagrams/) | Medium |
+| [0198-house-robber](https://github.com/khannaaarav23/Aarav_013/tree/main/0198-house-robber/) | Medium |
 | [0289-game-of-life](https://github.com/khannaaarav23/Aarav_013/tree/main/0289-game-of-life/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/khannaaarav23/Aarav_013/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0427-construct-quad-tree](https://github.com/khannaaarav23/Aarav_013/tree/main/0427-construct-quad-tree/) | Medium |
@@ -124,6 +125,7 @@ New solutions are added as new problem folders, so this overview does not need a
 | ------- | ------- |
 | [0045-jump-game-ii](https://github.com/khannaaarav23/Aarav_013/tree/main/0045-jump-game-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/khannaaarav23/Aarav_013/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0198-house-robber](https://github.com/khannaaarav23/Aarav_013/tree/main/0198-house-robber/) | Medium |
 | [0546-remove-boxes](https://github.com/khannaaarav23/Aarav_013/tree/main/0546-remove-boxes/) | Hard |
 | [0646-maximum-length-of-pair-chain](https://github.com/khannaaarav23/Aarav_013/tree/main/0646-maximum-length-of-pair-chain/) | Medium |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/khannaaarav23/Aarav_013/tree/main/1147-longest-chunked-palindrome-decomposition/) | Hard |
